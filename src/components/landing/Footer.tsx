@@ -9,25 +9,20 @@ export function Footer() {
         <div className="grid grid-cols-1 gap-8 md:grid-cols-4">
           <div className="md:col-span-1">
             <a href="#" className="flex items-center gap-2">
-              <Logo className="h-8 w-8" />
-              <span className="text-xl font-bold">AthinC</span>
+              <Logo className="h-8 w-auto" />
+              <span className="text-xl font-bold sr-only">AthinC</span>
             </a>
             <p className="mt-4 text-sm text-primary-foreground/80">
               Empowering Nigerian graduates with AI-driven career guidance.
             </p>
-            <div className="mt-4 flex space-x-4">
+            <div className="mt-4 flex space-x-2">
               <Button variant="ghost" size="icon" asChild>
-                <a href="#" aria-label="Facebook">
-                  <Facebook className="h-5 w-5" />
+                <a href="https://x.com/academy_thinc" target="_blank" rel="noopener noreferrer" aria-label="X">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="h-5 w-5"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
                 </a>
               </Button>
               <Button variant="ghost" size="icon" asChild>
-                <a href="#" aria-label="Twitter">
-                  <Twitter className="h-5 w-5" />
-                </a>
-              </Button>
-              <Button variant="ghost" size="icon" asChild>
-                <a href="#" aria-label="LinkedIn">
+                <a href="https://www.linkedin.com/company/athinc" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
                   <Linkedin className="h-5 w-5" />
                 </a>
               </Button>

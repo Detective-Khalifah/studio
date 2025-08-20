@@ -35,8 +35,8 @@ export function Navbar() {
       <div className="container mx-auto px-4">
         <div className="flex h-20 items-center justify-between">
           <a href="#home" className="flex items-center gap-2 text-primary">
-            <Logo className="h-8 w-8" />
-            <span className="text-2xl font-bold">AthinC</span>
+            <Logo className="h-8 w-auto" />
+            <span className="text-2xl font-bold sr-only">AthinC</span>
           </a>
           <nav className="hidden md:flex items-center gap-6">
             {navLinks.map((link) => (
@@ -63,8 +63,8 @@ export function Navbar() {
               <SheetContent side="right" className="w-[280px]">
                 <div className="p-4">
                   <a href="#home" className="flex items-center gap-2 text-primary mb-8" onClick={closeMobileMenu}>
-                    <Logo className="h-7 w-7" />
-                    <span className="text-xl font-bold">AthinC</span>
+                    <Logo className="h-7 w-auto" />
+                    <span className="text-xl font-bold sr-only">AthinC</span>
                   </a>
                   <nav className="flex flex-col gap-6">
                     {navLinks.map((link) => (
